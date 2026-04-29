@@ -20,7 +20,7 @@ namespace trpo_lab5
         {
             this.Text = "Калькулятор TRPO";
             this.Size = new System.Drawing.Size(400, 250);
-
+            this.BackColor = System.Drawing.Color.LightGray;
             txtA = new TextBox { Location = new System.Drawing.Point(50, 50), Size = new System.Drawing.Size(100, 20) };
             txtB = new TextBox { Location = new System.Drawing.Point(200, 50), Size = new System.Drawing.Size(100, 20) };
             btnAdd = new Button { Text = "Сложить", Location = new System.Drawing.Point(150, 100), Size = new System.Drawing.Size(80, 30) };
@@ -50,4 +50,5 @@ namespace trpo_lab5
         }
     }
 // функция для умножения двух чисел по кнопке
+
 }
